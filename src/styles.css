@@ -1,0 +1,134 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============ Safari Atlas — design system ============ */
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-bushveld: var(--bushveld);
+  --color-ochre: var(--ochre);
+  --color-ember: var(--ember);
+  --color-ink: var(--ink);
+
+  --shadow-soft: 0 1px 2px rgba(28,27,23,0.05), 0 8px 30px rgba(58,74,44,0.07);
+  --shadow-lift: 0 4px 12px rgba(28,27,23,0.07), 0 24px 60px rgba(58,74,44,0.14);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Safari Atlas earth palette */
+  --background: #f5f0e6;            /* cream */
+  --foreground: #1c1b17;            /* ink */
+
+  --card: #ede5d2;                  /* warm cream */
+  --card-foreground: #1c1b17;
+  --popover: #f5f0e6;
+  --popover-foreground: #1c1b17;
+
+  --primary: #3a4a2c;              /* bushveld green */
+  --primary-foreground: #f5f0e6;
+
+  --secondary: #ede5d2;            /* warm cream */
+  --secondary-foreground: #1c1b17;
+
+  --muted: #ede5d2;
+  --muted-foreground: #5d5851;     /* muted */
+
+  --accent: #c74a26;              /* ember */
+  --accent-foreground: #f5f0e6;
+
+  --destructive: #c74a26;
+  --destructive-foreground: #f5f0e6;
+
+  --border: #d9cfb8;              /* hairline rule */
+  --input: #d9cfb8;
+  --ring: #3a4a2c;
+
+  --bushveld: #3a4a2c;
+  --ochre: #b88746;
+  --ember: #c74a26;
+  --ink: #1c1b17;
+}
+
+.dark {
+  --background: #1c1b17;
+  --foreground: #f5f0e6;
+  --card: #26241d;
+  --card-foreground: #f5f0e6;
+  --popover: #26241d;
+  --popover-foreground: #f5f0e6;
+  --primary: #6b7f56;
+  --primary-foreground: #1c1b17;
+  --secondary: #2e2c23;
+  --secondary-foreground: #f5f0e6;
+  --muted: #2e2c23;
+  --muted-foreground: #b3ab9b;
+  --accent: #d4663f;
+  --accent-foreground: #1c1b17;
+  --destructive: #d4663f;
+  --destructive-foreground: #1c1b17;
+  --border: #3a382e;
+  --input: #3a382e;
+  --ring: #6b7f56;
+  --bushveld: #6b7f56;
+  --ochre: #c79a5c;
+  --ember: #d4663f;
+  --ink: #f5f0e6;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html, body { background-color: var(--color-background); color: var(--color-foreground); }
+  body { font-family: var(--font-sans); }
+  h1, h2, h3, h4, .font-serif { font-family: var(--font-serif); letter-spacing: -0.01em; }
+}
+
+/* Leaflet overrides */
+.leaflet-container { background: var(--color-background); font-family: var(--font-sans); z-index: 0; }
+.leaflet-pane, .leaflet-top, .leaflet-bottom { z-index: auto !important; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: var(--color-card); color: var(--color-foreground); border-radius: 12px; }
+
+/* Lodge marker — small ember-coloured circular pin */
+.lodge-pin {
+  background: transparent;
+  border: none;
+}
+.lodge-pin-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: var(--ember);
+  border: 2px solid #f5f0e6;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.4);
+}

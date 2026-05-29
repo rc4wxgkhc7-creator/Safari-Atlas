@@ -1,0 +1,16 @@
+{
+  "name": "Safari Atlas",
+  "short_name": "Safari Atlas",
+  "description": "A field guide to the lodges of Africa.",
+  "id": "/?source=pwa",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f0e6",
+  "theme_color": "#3a4a2c",
+  "orientation": "portrait",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "512x512", "purpose": "any maskable" }
+  ]
+}

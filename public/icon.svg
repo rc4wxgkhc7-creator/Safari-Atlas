@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#f5f0e6"/>
+  <g fill="#3a4a2c">
+    <!-- trunk -->
+    <path d="M247 430 L247 250 Q247 235 255 228 L262 250 L262 430 Z"/>
+    <!-- branches -->
+    <path d="M255 250 L150 196 L162 208 L255 262 Z"/>
+    <path d="M255 240 L370 188 L356 202 L255 252 Z"/>
+    <path d="M255 258 L210 210 L222 214 L255 270 Z"/>
+    <path d="M255 252 L322 206 L312 212 L255 264 Z"/>
+    <!-- flat-topped canopy (acacia) -->
+    <path d="M96 196 Q120 150 190 146 Q240 120 300 142 Q380 132 416 188 Q420 200 408 204 Q360 196 300 200 Q240 204 180 202 Q130 204 100 208 Q88 204 96 196 Z"/>
+    <ellipse cx="256" cy="178" rx="150" ry="26"/>
+  </g>
+</svg>
