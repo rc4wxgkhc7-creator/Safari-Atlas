@@ -5,10 +5,10 @@
   "compatibility_flags": ["nodejs_compat"],
   "main": "src/server.ts",
   "vars": {
-    "SUPABASE_URL": "",
-    "SUPABASE_PUBLISHABLE_KEY": "",
-    "VITE_SUPABASE_URL": "",
-    "VITE_SUPABASE_PUBLISHABLE_KEY": "",
-    "VITE_SUPABASE_PROJECT_ID": "",
+    "SUPABASE_URL": "https://vugpbktpxlabnltwohxl.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_tkbKI8_c9yW_GLpwM2OqeQ_Yf-Xh8dP",
+    "VITE_SUPABASE_URL": "https://vugpbktpxlabnltwohxl.supabase.co",
+    "VITE_SUPABASE_PUBLISHABLE_KEY": "sb_publishable_tkbKI8_c9yW_GLpwM2OqeQ_Yf-Xh8dP",
+    "VITE_SUPABASE_PROJECT_ID": "vugpbktpxlabnltwohxl",
   },
 }
